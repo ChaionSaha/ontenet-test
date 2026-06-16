@@ -2,7 +2,6 @@ import { useRef } from "react";
 
 import { useScroll } from "framer-motion";
 
-import FlavorsScene from "./FlavorsScene";
 import FootballScene from "./FootballScene";
 import HeroScene from "./HeroScene";
 import Navbar from "./Navbar";
@@ -22,16 +21,11 @@ export default function ScrollStory() {
         <>
             <Navbar />
 
-            <div ref={containerRef} className="relative h-[300vh]">
-                <HeroScene progress={scrollYProgress} />
-
-                <FootballScene progress={scrollYProgress} />
-
-                <FlavorsScene />
-
+            <div ref={containerRef} className="relative">
+                <HeroScene />
+                <FootballScene />
+                <FlavorCanGroup />
                 <CanActor progress={scrollYProgress} />
-
-                <FlavorCanGroup progress={scrollYProgress} />
             </div>
         </>
     );
