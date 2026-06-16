@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+html {
+    scroll-behavior: auto;
+}
+
+body {
+    margin: 0;
+    background: #000;
+    color: white;
+    overflow-x: hidden;
+    font-family: Inter, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #facc15;
+    border-radius: 999px;
+}
+
+.nitro-text {
+    -webkit-text-stroke: 2px white;
+    color: transparent;
+}
