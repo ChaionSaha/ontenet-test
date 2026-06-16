@@ -31,13 +31,7 @@ export default function FootballScene({ progress }: FootballSceneProps) {
                     opacity,
                     y: imageY,
                 }}
-                className="
-          absolute
-          inset-0
-          h-full
-          w-full
-          object-cover
-        "
+                className="absolute inset-0 h-full w-full object-cover"
             />
 
             <motion.div
@@ -45,34 +39,13 @@ export default function FootballScene({ progress }: FootballSceneProps) {
                     opacity,
                     y: titleY,
                 }}
-                className="
-          absolute
-          inset-0
-          flex
-          flex-col
-          items-center
-          justify-center
-          text-center
-        "
+                className="absolute inset-0 flex flex-col items-center justify-center text-center"
             >
-                <h2
-                    className="
-            text-7xl
-            font-black
-            tracking-[12px]
-          "
-                >
+                <h2 className="text-7xl font-black tracking-[12px]">
                     SINCE 2002
                 </h2>
 
-                <h3
-                    className="
-            mt-6
-            text-8xl
-            font-black
-            uppercase
-          "
-                >
+                <h3 className="mt-6 text-8xl font-black uppercase">
                     PRODUCING
                 </h3>
             </motion.div>

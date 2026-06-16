@@ -33,53 +33,16 @@ export default function CanActor({ progress }: CanActorProps) {
                     rotateX: 10,
                     rotateY: 15,
                 }}
-                className="
-          fixed
-          left-1/2
-          top-1/2
-          z-40
-          -translate-x-1/2
-          -translate-y-1/2
-          pointer-events-none
-          transform-gpu
-          will-change-transform
-        "
+                className="fixed left-1/2 top-1/2 z-40 -translate-x-1/2 -translate-y-1/2 pointer-events-none transform-gpu will-change-transform"
             >
                 {/* Shadow */}
-                <div
-                    className="
-            absolute
-            left-1/2
-            top-[85%]
-            h-10
-            w-56
-            -translate-x-1/2
-            rounded-full
-            bg-black/40
-            blur-3xl
-          "
-                />
+                <div className="absolute left-1/2 top-[85%] h-10 w-56 -translate-x-1/2 rounded-full bg-black/40 blur-3xl" />
 
                 {/* Floating Can */}
                 <motion.img
-                    animate={{
-                        y: [0, -20, 0],
-                    }}
-                    transition={{
-                        duration: 3,
-                        repeat: Infinity,
-                        ease: "easeInOut",
-                    }}
                     src={can}
                     alt="Nitro Can"
-                    className="
-            relative
-            z-10
-            w-[450px]
-            transform-gpu
-            will-change-transform
-            select-none
-          "
+                    className="relative z-10 w-112.5 transform-gpu will-change-transform select-none"
                     draggable={false}
                 />
             </motion.div>
@@ -89,18 +52,7 @@ export default function CanActor({ progress }: CanActorProps) {
                 style={{
                     opacity: labelOpacity,
                 }}
-                className="
-          fixed
-          left-1/2
-          top-[72%]
-          z-40
-          -translate-x-1/2
-          text-xl
-          font-bold
-          uppercase
-          tracking-[6px]
-          pointer-events-none
-        "
+                className="fixed left-1/2 top-[72%] z-40 -translate-x-1/2 text-xl font-bold uppercase tracking-[6px] pointer-events-none"
             >
                 Nitro
             </motion.p>

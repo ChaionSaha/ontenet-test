@@ -30,14 +30,7 @@ export default function SingleFlavor({
                 scale,
                 rotate,
             }}
-            className="
-              fixed
-              left-1/2
-              top-1/2
-              z-30
-              -translate-x-1/2
-              -translate-y-1/2
-            "
+            className="fixed left-1/2 top-1/2 z-30 -translate-x-1/2 -translate-y-1/2"
         >
             <motion.img
                 src={flavor.image}
@@ -49,14 +42,7 @@ export default function SingleFlavor({
                 style={{
                     opacity: labelOpacity,
                 }}
-                className="
-                mt-4
-                text-center
-                text-xl
-                font-bold
-                uppercase
-                tracking-[6px]
-              "
+                className="mt-4 text-center text-xl font-bold uppercase tracking-[6px]"
             >
                 {flavor.name}
             </motion.p>
