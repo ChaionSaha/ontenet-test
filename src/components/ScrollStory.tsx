@@ -24,7 +24,7 @@ export default function ScrollStory() {
             <div ref={containerRef} className="relative">
                 <HeroScene />
                 <FootballScene />
-                <FlavorCanGroup />
+                <FlavorCanGroup progress={scrollYProgress} />
                 <CanActor progress={scrollYProgress} />
             </div>
         </>

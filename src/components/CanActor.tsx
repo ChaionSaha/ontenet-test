@@ -7,7 +7,7 @@ interface CanActorProps {
 }
 
 export default function CanActor({ progress }: CanActorProps) {
-    const scale = useTransform(progress, [0, 0.5, 1], [2, 3, 1.7]);
+    const scale = useTransform(progress, [0, 0.5, 0.6, 1], [2, 3, 3, 1.7]);
     const rotate = useTransform(progress, [0, 0.3, 0.65, 1], [0, 0, 0, -90]);
     const y = useTransform(progress, [0, 0.5, 0.8, 1], [0, 0, 0, -45]);
 

@@ -1,3 +1,33 @@
+import {
+    FacebookIcon,
+    InstagramIcon,
+    LinkedinIcon,
+    TwitterIcon,
+} from "../icons";
+
+const socialLinks = [
+    {
+        icon: FacebookIcon,
+        title: "Facebook Icon",
+        link: "https://www.facebook.com/",
+    },
+    {
+        icon: InstagramIcon,
+        title: "Instagram Icon",
+        link: "https://www.instagram.com/",
+    },
+    {
+        icon: TwitterIcon,
+        title: "Twitter Icon",
+        link: "https://x.com/",
+    },
+    {
+        icon: LinkedinIcon,
+        title: "Linkedin Icon",
+        link: "https://www.linkedin.com/",
+    },
+];
+
 export default function HeroScene() {
     return (
         <section className="h-screen overflow-hidden flex items-end justify-center relative">
@@ -19,6 +49,18 @@ export default function HeroScene() {
                     <button className="py-2.5 px-12 border border-white bg-transparent hover:bg-white hover:text-black duration-150 cursor-pointer">
                         More Info
                     </button>
+                </div>
+                <div className="flex items-center gap-3 justify-end">
+                    {socialLinks.map((link, index) => {
+                        const Icon = link.icon;
+                        return (
+                            <a key={index} href={link.link} className="block">
+                                <div className="rounded-full border border-primary p-3 text-primary">
+                                    <Icon className="size-5" />
+                                </div>
+                            </a>
+                        );
+                    })}
                 </div>
             </div>
 
