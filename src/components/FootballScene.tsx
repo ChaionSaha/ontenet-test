@@ -2,11 +2,6 @@ import { motion } from "motion/react";
 import footballer from "../assets/footballer-bg-image.png";
 
 export default function FootballScene() {
-    /*
-    Timeline:
-    0.30 → 0.65
-  */
-
     return (
         <section className="h-screen overflow-hidden grid lg:grid-cols-2 gap-20 px-12">
             <motion.img
